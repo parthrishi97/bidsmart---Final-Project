@@ -4,7 +4,7 @@ A responsive website for **BidSmart Consulting**, an early-stage performance mar
 
 This site was built as my end-term project for a web development course. I built it for a real business, with the owner's permission.
 
-**Live site:** _add your GitHub Pages link here_
+**Live site: https://parthrishi97.github.io/bidsmart---Final-Project/**
 
 ## About the business
 
